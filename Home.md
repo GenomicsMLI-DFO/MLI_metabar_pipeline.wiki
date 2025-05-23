@@ -2,6 +2,18 @@
 
 Welcome to the MLI metabar pipeline documentation. This wiki provides detailed information about each step of the pipeline, including the outputs generated at each stage.
 
+## About the Pipeline
+
+The eDNA Analysis Pipeline is designed to process environmental DNA (eDNA) sequencing data. It uses the DADA2 pipeline for quality control, error modeling, and denoising, and generates Exact Sequence Variants (ESVs) for downstream analysis.
+
+The pipeline is modular and structured into sequential steps, each responsible for a specific part of the data processing workflow:
+
+- **Step 02** handles raw data processing and ESV generation.
+- **Step 03** performs taxonomic assignment using multiple methods (e.g., BLAST, LCA).
+- **Step 04** applies quality filters, detects contaminants, excludes undesired taxa, and classifies MOTUs and PCRs using the `metabaR` package.
+
+Each step produces standardized outputs and visual diagnostics to support 
+
 ## Steps in the Pipeline
 
 1. [Step 02 – Processing RAW Multiplexed Data](02_Process_RAW_Multiplexed)
@@ -11,11 +23,10 @@ Welcome to the MLI metabar pipeline documentation. This wiki provides detailed i
 2. [Step 03 – Taxonomic Assignment](03_Taxonomic_Assignment)
    - This step assigns taxonomy to Exact Sequence Variants (ESVs) using multiple methods, including BLAST against the NCBI nt database, and compares results to generate a final consensus assignment.
 
-More steps will be added as the documentation is completed.
 
-## About the Pipeline
+3. [Step 04 – ESV Table Correction](ESV_Table_Correction)
+This step performs quality control and correction of ESV tables using the `metabaR` package. It includes tag-jump filtering, contaminant detection, exclusion of undesired taxa, and classification of MOTUs and PCRs. Final outputs include raw, post-tagjump, and fully corrected ESV tables and metadata.
 
-The eDNA Analysis Pipeline is designed to process environmental DNA (eDNA) sequencing data. It uses the DADA2 pipeline for quality control, error modeling, and denoising, and generates Exact Sequence Variants (ESVs) for downstream analysis.
 
 ## Contact
 
