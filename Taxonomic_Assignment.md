@@ -1,6 +1,6 @@
 # Step 03 – Taxonomic Assignment
 
-This step assigns taxonomy to Exact Sequence Variants (ESVs) using multiple methods, including BLAST against the NCBI nt database and comparison of results across methods.
+This step assigns taxonomy to Exact Sequence Variants (ESVs) using multiple methods, including BLAST against the NCBI nt database or any reference sequence database, and comparison of results across methods.
 
 ---
 
@@ -20,10 +20,18 @@ A long-format table containing:
 
 ---
 
-## 03b_TaxoAssign_Blast (NCBI nt)
+## 03b_TaxoAssign (3 scripts available)
 
 **Purpose:**  
-Assign taxonomy using BLAST against the NCBI nt database, using both Top Hit and Lowest Common Ancestor (LCA) strategies at multiple identity thresholds (95%, 97%, 99%).
+Assign taxonomy using on of the three script available:
+
+1. The script **03b_TaxoAssign_Blast.R** performs basic blast assignments using NCBI-nt (Genbank) database using both Top Hit and Lowest Common Ancestor (LCA) strategies at multiple identity thresholds (95%, 97%, 99%).
+
+2. The script **03b_TaxoAssign_Blast_local.R** performs blast assignments using local reference sequences using both Top Hit and Lowest Common Ancestor (LCA) strategies at multiple identity thresholds (95%, 97%, 99%).
+
+3. The script **03b_TaxoAssign_RDP.R** within *01_Code* folder performs basic RDP assignments using a pre-trained dataset. 
+
+You can choose to run one or more assignment methods. 
 
 **Main Outputs:**
 

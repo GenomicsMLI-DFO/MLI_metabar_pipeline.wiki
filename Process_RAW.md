@@ -1,9 +1,15 @@
 
-# Step 02 – Processing RAW Multiplexed Data
+# Step 02 – Processing RAW Data
 
-This step processes raw demultiplexed eDNA sequencing data where **loci are multiplexed**. It includes quality control, adapter trimming, filtering, error modeling, denoising, chimera removal, and ESV generation using the **DADA2** pipeline.
+This step processes raw eDNA sequencing data where **loci are multiplexed or not**. It includes quality control, adapter trimming, filtering, error modeling, denoising, chimera removal, and ESV generation using the **DADA2** pipeline.
 
-## Main Outputs
+- Use the file **`02_Process_RAW.R`** within `01_Code folder` to transform raw reads into an ESV table on demultiplexed data.
+
+  OR
+
+- Use the file **`02_Process_RAW_Multiplexed.R`** within **`01_Code folder`** to transform raw reads into an ESV table on multiplexed data (same sample but at different loci).
+
+## Main Steps and Outputs
 
 All outputs are saved under the `02_Results/` and `00_Data/` directories.
 
