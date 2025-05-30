@@ -38,7 +38,6 @@ You can choose to run one or more assignment methods.
 `02_Results/03_TaxoAssign/01_Blast_nt/`
 - `TopHit.<threshold>.<locus>.csv` and `LCA.<threshold>.<locus>.csv`: Assignment results per method and threshold  
 - `RES.all.ncbi.csv`: Combined results for all loci and thresholds  
-- `RES.all.ncbi.wSamples.csv`: Results joined with ESV metadata  
 - `Comparison_Blast.png`: Visualization comparing taxonomic assignments across methods and thresholds  
 - `TaxoAssign_Blast.log`: Log file with software versions and parameters  
 
