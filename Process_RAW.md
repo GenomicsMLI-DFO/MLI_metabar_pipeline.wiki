@@ -23,7 +23,9 @@ All outputs are saved under the `02_Results/` and `00_Data/` directories.
 - **`multiqc_report.html`** (in each folder)  
   Aggregated quality reports.
 
-### Demultiplexing and Adapter Trimming (Cutadapt)
+### Demultiplexing and Adapter Trimming (Fastp, Cutadapt)
+- **`00_Data/01c_Raw_Fastq/`**  
+  Fastp processed FASTQ files.
 - **`00_Data/02a_Cutadapt/`**  
   Demultiplex and Trimmed FASTQ files.
 - **`02_Results/02_Filtrations/Cutadapt_Stats_Nreads.csv`**  
@@ -47,13 +49,17 @@ All outputs are saved under the `02_Results/` and `00_Data/` directories.
 - **`err.F.<locus>.Rdata`, `err.R.<locus>.Rdata`**  
   Saved error models for forward and reverse reads.
 
-### Sequence Table and Chimera Removal
-- **`00_Data/03b_SeqTab_dada2/seqtab.wCHIM.<locus>.Rdata`**  
-  Sequence table before chimera removal.
+### Sequence Table, ESV Length Filtration and Chimera Removal
+- **`00_Data/03b_SeqTab_dada2/seqtab.raw.<locus>.Rdata`**  
+  Raw sequence table produced by dada2.
+- **`00_Data/03b_SeqTab_dada2/seqtab.length.<locus>.Rdata`**  
+  Sequence table after ESV length filtration
 - **`00_Data/03b_SeqTab_dada2/ESVtab.noCHIM.<locus>.Rdata`**  
   Sequence table after chimera removal.
 - **`ESVtab_Stats_Nreads.csv`**  
-  Read counts before and after chimera removal.
+  Read counts before and after ESV length filtration and chimera removal.
+- **`ESV_length_filt.png`**  
+  Distribution of ESV lengths before filtration.
 - **`Nreads_filt.png`**  
   Visualization of read retention across steps.
 
